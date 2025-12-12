@@ -1,0 +1,26 @@
+# 临时文件
+temp/
+.vscode/
+
+# 图片文件（如果需要，可以移除这行）
+*.png
+
+# macOS
+.DS_Store
+
+# 敏感信息
+*.key
+*_secret*
+.env
+
+# 日志
+*.log
+
+# Node modules (如果有的话)
+node_modules/
+
+# 编辑器
+.idea/
+*.swp
+*.swo
+*~
